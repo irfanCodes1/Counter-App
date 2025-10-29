@@ -1,0 +1,29 @@
+body{
+    margin: 0;
+    background-image: url(images/ChatGPT\ Image\ Oct\ 30\,\ 2025\,\ 01_25_27\ AM.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    text-align: center;
+    font-size: larger;
+}
+h1{
+    font-size: 50px;
+     font-weight: bolder;
+}
+
+h2{
+    font-weight: bolder;
+    font-size: 70px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+#btn{
+    margin-top: 20px;
+    margin-left: 10px;
+    width: 150px;
+    padding: 10px 15px;
+    background: darkred;
+    border: none;
+    border-radius: 5px;
+    color: white;
+}
